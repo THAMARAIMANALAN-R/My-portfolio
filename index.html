@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thamaraimanalan R | Software Development Engineer</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #1f2937;
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  padding: 90px 10%;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #4b5563;
+  max-width: 700px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.primary {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.outline {
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+/* SECTIONS */
+.section {
+  padding: 70px 10%;
+}
+
+.section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.light {
+  background: #f9fafb;
+}
+
+/* SKILLS */
+.skill-group {
+  margin-bottom: 20px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chips span {
+  padding: 6px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* PROFILES */
+.links li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.links a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="brand">TR</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#profiles">Profiles</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Thamaraimanalan R</h1>
+    <h2>Software Development Engineer (Aspiring)</h2>
+    <p>
+      Computer Science undergraduate focused on Java, Data Structures & Algorithms,
+      and clean frontend engineering. Actively building strong SDE fundamentals.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn outline">Contact</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h3>About Me</h3>
+    <p>
+      I am a Computer Science Engineering undergraduate at Bannari Amman Institute of Technology
+      with hands-on experience in frontend development, hackathons, and team leadership.
+      My current focus is on strengthening Java-based problem solving, object-oriented design,
+      and core software engineering principles to transition into a strong SDE role.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section light">
+    <h3>Technical Skills</h3>
+
+    <div class="skill-group">
+      <h4>Programming</h4>
+      <div class="chips">
+        <span>Java</span>
+        <span>C</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h4>Core Concepts</h4>
+      <div class="chips">
+        <span>OOPS</span>
+        <span>Data Structures</span>
+        <span>Algorithms</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h4>Web Technologies</h4>
+      <div class="chips">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h4>Tools</h4>
+      <div class="chips">
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h3>Projects & Experience</h3>
+
+    <div class="projects">
+
+      <div class="card">
+        <h4>Neural Nexus – AI-Based Digital Heritage Platform</h4>
+        <p class="meta">Hackathon MVP | Team Lead</p>
+        <p>
+          Built a frontend MVP for AI-assisted storytelling of ancient manuscripts.
+          Identified OCR accuracy gaps, backend limitations, and ML pipeline improvements,
+          and defined a scalable full-stack roadmap.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>Integrated Hostel Management System</h4>
+        <p class="meta">Frontend Developer | Celesta’25 – BIT</p>
+        <p>
+          Developed a React-based role-driven dashboard for hostel operations,
+          including room allocation, outing requests, and maintenance workflows,
+          following component-based architecture.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>Photographer Portfolio Website</h4>
+        <p class="meta">Runner-Up | Frontend Frenzy 2.0</p>
+        <p>
+          Designed and implemented a responsive portfolio using HTML and CSS.
+          Achieved runner-up position in a competitive frontend development event.
+        </p>
+        <a class="link" href="https://extraordinary-unicorn-72cdd1.netlify.app/" target="_blank">
+          Live Demo →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section id="profiles" class="section light">
+    <h3>Professional Profiles</h3>
+    <ul class="links">
+      <li><a href="https://github.com/THAMARAIMANALAN-R" target="_blank">GitHub</a></li>
+      <li><a href="https://leetcode.com/thamaraimanalan436/" target="_blank">LeetCode (120+ problems)</a></li>
+      <li><a href="https://www.linkedin.com/in/thamaraimanalan-r-553b6722b" target="_blank">LinkedIn</a></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h3>Contact</h3>
+    <p>Email: rthamaraimanalan@gmail.com</p>
+    <p>Phone: +91 8220073173</p>
+    <p>Location: Palani, Tamil Nadu</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Thamaraimanalan R</p>
+  </footer>
+
+</body>
+</html>
